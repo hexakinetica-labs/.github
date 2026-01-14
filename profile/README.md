@@ -1,9 +1,8 @@
 # HexaKinetica Labs
 
-> **Specialized Engineering Resources.**
 >
-> Useful utilities and our R&D foundations.
-
+> **Useful utilities and our R&D foundations.**
+>
 ---
 
 ### Active Utilities
