@@ -6,12 +6,19 @@ HexaLabs is where [Hexakinetica](https://github.com/hexakinetica) keeps its expe
 
 <table>
   <tr>
+    <td width="50%"><a href="https://github.com/hexakinetica-labs/RDT-book"><img src="https://raw.githubusercontent.com/hexakinetica-labs/.github/main/docs/cards/rdt-book.jpg" alt="The RDT Book"></a></td>
+    <td width="50%" valign="top"><b><a href="https://github.com/hexakinetica-labs/RDT-book">The RDT Book</a></b><br>How to build the controller of an industrial robot, in 163 pages: from the button on the screen to the servo motor.<br><br><a href="https://github.com/hexakinetica-labs/RDT-book/blob/main/RDT-book.pdf">Read the PDF</a> &nbsp;·&nbsp; <a href="https://doi.org/10.5281/zenodo.25635293">DOI</a></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="50%"><a href="https://github.com/hexakinetica-labs/MotorConfigurator"><img src="https://raw.githubusercontent.com/hexakinetica-labs/.github/main/docs/cards/motor-configurator.jpg" alt="Motor configurator"></a></td>
     <td width="50%"><a href="https://github.com/hexakinetica-labs/RDT-core"><img src="https://raw.githubusercontent.com/hexakinetica-labs/.github/main/docs/cards/rdt-core.jpg" alt="RDT-core"></a></td>
   </tr>
   <tr>
     <td valign="top"><b><a href="https://github.com/hexakinetica-labs/MotorConfigurator">Motor configurator</a></b><br>Sets up, tunes and tests EtherCAT servo drives. <a href="https://youtu.be/gU8G4GgxzSM">Video</a></td>
-    <td valign="top"><b><a href="https://github.com/hexakinetica-labs/RDT-core">RDT-core</a></b><br>The controller explained in <a href="https://github.com/hexakinetica/RDT-book">The RDT Book</a>. <a href="https://youtu.be/JDtNz1AyA9I">Video</a></td>
+    <td valign="top"><b><a href="https://github.com/hexakinetica-labs/RDT-core">RDT-core</a></b><br>The controller explained in <a href="https://github.com/hexakinetica-labs/RDT-book">The RDT Book</a>. <a href="https://youtu.be/JDtNz1AyA9I">Video</a></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/hexakinetica-labs/KUKA-KR6-R900-Inverse-Kinematics-ROS2-GUI"><img src="https://raw.githubusercontent.com/hexakinetica-labs/.github/main/docs/cards/kr6-ros2.jpg" alt="KUKA KR6 in ROS 2"></a></td>
